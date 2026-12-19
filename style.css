@@ -1,0 +1,148 @@
+body {
+    display: flex;
+    justify-content: center;
+    background-color: #1a1d27;
+}
+
+#Calculator {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 400px;
+    height: 550px;
+    border: 1px solid gold;
+    border-radius: 15px;
+    margin-top: 50px;
+    gap: 15px;
+    background: linear-gradient(#1e2140,#0f1117);
+}
+
+#screen {
+    width: 90%;
+    height: 60px;
+    margin: 0;              
+    text-align: right ;
+    font-size: 50px;
+    border: 1px solid silver;
+    background-color: #11131a;
+    color: white;
+    border-radius: 15px;
+    padding-right: 15px;
+    box-sizing: border-box;
+}
+
+#buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    grid-template-areas:
+        "clear clear clear clear"
+        "b1 b2 b3 add"
+        "b4 b5 b6 sub"
+        "b7 b8 b9 multi"
+        "b0 remove divide equal";
+    gap: 5px;
+    width: 90%;
+    flex: 1;                  
+    margin-bottom: 15px;
+}
+
+#b1,
+#b2,
+#b3,
+#b4,
+#b5,
+#b6,
+#b7,
+#b8,
+#b9,
+#b0,
+#add,
+#sub,
+#multi,
+#divide,
+#equal,
+#clear,
+#remove {
+    border: 1px solid black;
+    font-size: 20px;
+    padding: 20px;
+    background-color: #262a38;
+    color: snow;
+    border-radius: 15px;
+
+}
+#heading{
+    display: flex;
+    align-items: flex-start;
+    color: gray;
+}
+
+#b1 {
+    grid-area: b1;
+}
+
+#b2 {
+    grid-area: b2;
+}
+
+#b3 {
+    grid-area: b3;
+}
+
+#b4 {
+    grid-area: b4;
+}
+
+#b5 {
+    grid-area: b5;
+}
+
+#b6 {
+    grid-area: b6;
+}
+
+#b7 {
+    grid-area: b7;
+}
+
+#b8 {
+    grid-area: b8;
+}
+
+#b9 {
+    grid-area: b9;
+}
+
+#b0 {
+    grid-area: b0;
+}
+
+#add {
+    grid-area: add;
+}
+
+#sub {
+    grid-area: sub;
+}
+
+#multi {
+    grid-area: multi;
+}
+
+#divide {
+    grid-area: divide;
+}
+
+#equal {
+    grid-area: equal;
+}
+
+#clear {
+    grid-area: clear;
+}
+
+#remove {
+    grid-area: remove;
+}
